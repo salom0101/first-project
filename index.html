@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,82 +7,111 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!DOCTYPE html>
-<html lang="uz">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sog‘lom turmush tarzi</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-<h1>Sog‘lom turmush tarzi</h1>
-<p>Sog‘lom hayot — baxtli kelajak!</p>
+    <header>
+<h1>Sevimli kino va multfilmlar</h1>
+<nav>
+<a href="#filmlar">Filmlar</a>
+<a href="#sharhlar">Sharhlar</a>
+<a href="#baho">Baho berish</a>
+</nav>
 </header>
 
-<div class="cards">
+<section id="filmlar">
+<h2>Filmlar ro'yxati</h2>
 
-<div class="card">
-<h2>Kun tartibim</h2>
 <table>
 <tr>
-<th>Soat</th>
-<th>Mashg‘ulot</th>
+<th>Nomi</th>
+<th>Janri</th>
+<th>Yili</th>
+<th>Reyting</th>
 </tr>
-<tr><td>07:00</td><td>Uyg‘onish</td></tr>
-<tr><td>07:30</td><td>Badantarbiya</td></tr>
-<tr><td>08:00</td><td>Nonushta</td></tr>
-<tr><td>09:00</td><td>Dars qilish</td></tr>
-<tr><td>13:00</td><td>Tushlik</td></tr>
-<tr><td>15:00</td><td>Sayr qilish</td></tr>
-<tr><td>18:00</td><td>Sport bilan shug‘ullanish</td></tr>
-<tr><td>21:00</td><td>Dam olish</td></tr>
+<tr>
+<td>Titanic</td>
+<td>Drama</td>
+<td>1997</td>
+<td class="yuqori">9.0</td>
+</tr>
+<tr>
+<td>Avatar</td>
+<td>Fantastika</td>
+<td>2009</td>
+<td class="yuqori">8.5</td>
+</tr>
+<tr>
+<td>Frozen</td>
+<td>Multfilm</td>
+<td>2013</td>
+<td class="yuqori">8.2</td>
+</tr>
+<tr>
+<td>Shrek</td>
+<td>Komediya</td>
+<td>2001</td>
+<td>7.9</td>
+</tr>
+<tr>
+<td>Home Alone</td>
+<td>Komediya</td>
+<td>1990</td>
+<td>7.7</td>
+</tr>
+<tr>
+<td>The Lion King</td>
+<td>Multfilm</td>
+<td>1994</td>
+<td class="yuqori">8.5</td>
+</tr>
 </table>
-</div>
+</section>
 
-<div class="card">
-<h2>Foydali maslahatlar</h2>
-<ul>
-<li>Ko‘proq suv iching.</li>
-<li>Meva va sabzavotlar iste'mol qiling.</li>
-<li>Har kuni sport bilan shug‘ullaning.</li>
-<li>Vaqtida uxlang.</li>
-<li>Toza havoda sayr qiling.</li>
-<li>Shaxsiy gigiyenaga rioya qiling.</li>
-<li>Kun tartibiga amal qiling.</li>
-</ul>
-</div>
+<section id="sharhlar">
+<h2>Filmlar haqida sharhlar</h2>
 
-<div class="card">
-<h2>Natijalarim</h2>
+<article>
+<h3>Titanic</h3>
+<p>Bu juda qiziqarli va ta'sirli film.</p>
+<p>Muallif: Mohinabonu</p>
+</article>
+
+<article>
+<h3>Frozen</h3>
+<p>Bu multfilm menga juda yoqadi.</p>
+<p>Muallif: Mohinabonu</p>
+</article>
+</section>
+
+<section id="baho">
+<h2>Filmga baho berish</h2>
+
 <form>
-<label>Sana:</label>
-<input type="date" required>
+<label>Filmni tanlang:</label>
+<select>
+<option>Titanic</option>
+<option>Avatar</option>
+<option>Frozen</option>
+<option>Shrek</option>
+<option>Home Alone</option>
+<option>The Lion King</option>
+</select>
 
-<label>Qadamlar soni:</label>
-<input type="number" placeholder="Qadamlar soni">
+<p>Baho:</p>
+<input type="radio" name="baho"> 1
+<input type="radio" name="baho"> 2
+<input type="radio" name="baho"> 3
+<input type="radio" name="baho"> 4
+<input type="radio" name="baho"> 5
 
-<p>Mashg‘ulot turi:</p>
-<input type="checkbox"> Yurish
-<br>
-<input type="checkbox"> Yugurish
-<br>
-<input type="checkbox"> Gimnastika
-<br>
-<input type="checkbox"> Velosiped
+<p>Sharh yozing:</p>
+<textarea placeholder="Fikringizni yozing"></textarea>
 
-<p>Izoh:</p>
-<textarea rows="4" placeholder="Izoh yozing"></textarea>
-
-<button type="submit">Natijani saqlash</button>
+<button type="submit">Yuborish</button>
 </form>
-</div>
+</section>
 
-</div>
+<footer>
+<p>2026 Sevimli kino va multfilmlar</p>
+</footer>
 
-</body>
-</html>
 </body>
 </html>

@@ -1,94 +1,106 @@
-body {
+* {
 margin: 0;
-padding: 20px;
-font-family: Arial, sans-serif;
-background-color: #e8f5e9;
-color: #333;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: #121212;
+color: white;
+font-family: Arial;
 }
 
 header {
+background-color: #222;
 text-align: center;
-background-color: #c8e6c9;
-padding: 20px;
-border-radius: 12px;
+padding: 25px;
 }
 
-h1, h2 {
-color: #1b5e20;
+h1, h2, h3 {
+color: gold;
+margin-bottom: 15px;
 }
 
-.cards {
-display: flex;
-flex-wrap: wrap;
-gap: 20px;
-justify-content: center;
-margin-top: 25px;
+nav {
+margin-top: 20px;
 }
 
-.card {
-background-color: white;
-padding: 20px;
-border-radius: 12px;
-flex: 1 1 300px;
-box-shadow: 0 3px 8px #bdbdbd;
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+padding-bottom: 5px;
+}
+
+nav a:hover {
+border-bottom: 2px solid gold;
+}
+
+section {
+padding: 30px;
+margin: 20px;
 }
 
 table {
 width: 100%;
 border-collapse: collapse;
+background-color: #252525;
 }
 
 th, td {
-border: 1px solid #81c784;
-padding: 10px;
+border: 1px solid gray;
+padding: 12px;
 text-align: center;
 }
 
 th {
-background-color: #388e3c;
+background-color: #444;
+color: gold;
+}
+
+.yuqori {
+color: #00ff99;
+font-weight: bold;
+}
+
+article {
+background-color: #252525;
+padding: 20px;
+margin: 15px 0;
+border-left: 4px solid gold;
+}
+
+form {
+background-color: #252525;
+padding: 20px;
+}
+
+select, textarea {
+width: 100%;
+padding: 12px;
+margin: 10px 0;
+background-color: #333;
 color: white;
-}
-
-ul {
-list-style-type: square;
-padding-left: 25px;
-}
-
-li {
-margin-bottom: 12px;
-}
-
-input, textarea {
-padding: 10px;
-margin: 8px 0;
-border: 1px solid #81c784;
-border-radius: 6px;
 }
 
 textarea {
-width: 95%;
+height: 100px;
 }
 
 button {
-background-color: #2e7d32;
-color: white;
-padding: 12px 20px;
+background-color: gold;
+color: black;
+padding: 12px 25px;
 border: none;
-border-radius: 8px;
 cursor: pointer;
 }
 
 button:hover {
-background-color: #1b5e20;
+background-color: orange;
 }
 
-@media (max-width: 600px) {
-.cards {
-flex-direction: column;
-}
-
-.card {
-width: 100%;
-box-sizing: border-box;
-}
+footer {
+background-color: #222;
+text-align: center;
+padding: 20px;
 }
